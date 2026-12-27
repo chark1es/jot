@@ -2,7 +2,7 @@
 
 ## Unslop
 
-Read the unslop skill and apply it to every piece of writing you produce: replies, commit messages, PR text, comments, and docs. Finish the unslop pass before the user sees the text.
+Read `~/.agents/skills/unslop/SKILL.md` and apply it to every piece of writing you produce: replies, commit messages, PR text, comments, and docs. Finish the unslop pass before the user sees the text.
 
 ## Documentation
 
@@ -19,6 +19,6 @@ Read the docs that cover the change before you edit.
 
 When the user states a lasting preference, append it as a bullet in this section in the same turn. Write it as an instruction, not a quote.
 
-- Always apply the Apple Design skill when reviewing or changing mobile UI.
+- Use the `impeccable` skill when reviewing or changing mobile UI.
 - Keep typing and UI animations smooth, and verify interaction performance when changing either path.
 - Prefer maintained Expo or platform packages for standard UI patterns instead of building custom replacements.
